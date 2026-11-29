@@ -18,7 +18,7 @@
     "@astrojs/vercel": "^11.0.22",
     "@iconify-json/ph": "^1.2.2",
     "astro": "^7.4.13",
-    "vite": "^7.3.8"
+    "vite": "^8.0.0"
   },
   "devDependencies": {
     "@evan-yang/eslint-config": "^1.0.9",
