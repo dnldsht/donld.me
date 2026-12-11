@@ -15,6 +15,7 @@
     "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx,.astro --fix"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vercel": "^11.0.22",
     "@iconify-json/ph": "^1.2.2",
     "astro": "^7.4.13",

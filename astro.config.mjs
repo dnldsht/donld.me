@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config'
 import unocss from 'unocss/astro'
 import vercel from '@astrojs/vercel'
+import sitemap from '@astrojs/sitemap'
 
 export default defineConfig({
   site: 'https://donld.me',
@@ -10,7 +11,7 @@ export default defineConfig({
       wrap: false,
     },
   },
-  integrations: [unocss(
+  integrations: [sitemap(), unocss(
     { injectReset: true },
   )],
   server: {

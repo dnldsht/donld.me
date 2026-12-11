@@ -1,1 +1,4 @@
-user-agent: *
+User-agent: *
+Allow: /
+
+Sitemap: https://donld.me/sitemap-index.xml
